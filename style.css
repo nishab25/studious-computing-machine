@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    background: #76a5d4;
+    text-align: center;
+    padding: 20px
+}
+h1{
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+.box {
+  width: 200px;
+  margin: 10px auto;
+  padding: 12px;
+  background: #ddd;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.box.active {
+  background: #4caf50;
+  color: #fff;
+}
+
+input {
+  display: block;
+  margin: 8px auto ;
+  padding: 8px;
+  font-size:25px;
+  border-radius: 30px;
+  width: 180px;
+}
+
+button {
+  padding: 8px 15px;
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  font-size: 20px;
+  border-radius: 6px;
+}
